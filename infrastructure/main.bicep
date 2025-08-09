@@ -19,6 +19,9 @@ module resourceGroup 'br:mcr.microsoft.com/bicep/avm/res/resources/resource-grou
   params:{
     name:  toLower('rg-${nameSuffix}')
     location: location
+    tags: {
+      Demo: 'BeerCity'
+    }
   }
 
 }
